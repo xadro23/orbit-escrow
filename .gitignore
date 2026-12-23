@@ -1,0 +1,14 @@
+# secrets — testnet agent keys live here, never commit
+.env
+client/.env
+
+# rust
+target/
+Cargo.lock
+
+# node
+node_modules/
+
+# misc
+.DS_Store
+*.wasm
